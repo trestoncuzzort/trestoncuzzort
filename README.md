@@ -2,7 +2,7 @@
 
 I send bug fixes to widely used open-source C and C++ projects, and I build the tooling that checks them.
 
-- **Upstream fixes.** 42 pull requests merged across 16 projects: flight controllers, an RTOS, and network, parsing and numeric libraries. Most are defects in input handling and integer arithmetic, found with bounded model checking (CBMC), sanitizers and AI assistance.
+- **Upstream fixes.** 48 pull requests merged across 22 projects: flight controllers, an RTOS, Linux system services, and network, parsing and numeric libraries. Most are defects in input handling and integer arithmetic, found with bounded model checking (CBMC), sanitizers and AI assistance.
 - **[dawnr](https://github.com/trestoncuzzort/dawnr).** Research software for coding with language models and checking the generated programs against tests and seven formal verifiers (Dafny, Verus, SPARK, Frama-C, Lean 4, Rocq, F\*), with a separate CBMC gate for real C functions.
 - **[tup](https://github.com/trestoncuzzort/tup).** Linux From Scratch for arm64 built by a driver instead of by hand, with a receipt for every step: 139 book pages, 96 hashed source tarballs, and a disk image that boots under UEFI.
 - **[locallm](https://github.com/trestoncuzzort/locallm).** A transformer trainer that builds language models from random weights on local hardware: tokenizer, multi-GPU training with exact resume, KV-cache and int8 inference, and a research record registered before each experiment ran.
@@ -15,6 +15,10 @@ I send bug fixes to widely used open-source C and C++ projects, and I build the 
 | [Zephyr RTOS](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+author%3Atrestoncuzzort+is%3Amerged) | 1 | [bitarray: overflow in region bounds checks](https://github.com/zephyrproject-rtos/zephyr/pull/123506) |
 | [libuv](https://github.com/libuv/libuv/pulls?q=is%3Apr+author%3Atrestoncuzzort+is%3Amerged) | 1 | [idna: reject truncated UTF-8 sequences](https://github.com/libuv/libuv/pull/5414) |
 | [open62541](https://github.com/open62541/open62541/pulls?q=is%3Apr+author%3Atrestoncuzzort+is%3Amerged) | 1 | [UA_DateTime_parse truncated the year to 16 bits](https://github.com/open62541/open62541/pull/8686) |
+| [fwupd](https://github.com/fwupd/fwupd/pulls?q=is%3Apr+author%3Atrestoncuzzort+is%3Amerged) | 1 | [kernel command line: skip repeated separators](https://github.com/fwupd/fwupd/pull/11580) |
+| [Net-SNMP](https://github.com/net-snmp/net-snmp/pulls?q=is%3Apr+author%3Atrestoncuzzort+is%3Amerged) | 1 | [port number truncated in netsnmp_parse_ep_str()](https://github.com/net-snmp/net-snmp/pull/1197) |
+| [mruby](https://github.com/mruby/mruby/pulls?q=is%3Apr+author%3Atrestoncuzzort+is%3Amerged) | 1 | [mrbc: output name for an input name that has no dot](https://github.com/mruby/mruby/pull/8026) |
+| [keepalived](https://github.com/acassen/keepalived/pull/2782), [Kamailio](https://github.com/kamailio/kamailio/pull/5264), [lldpd](https://github.com/lldpd/lldpd/pull/839) | 3 | invalid vrrp_script weight, invalid ka_reply_codes value, sign of LLDP-MED coordinates between -1 and 1 |
 | [Betaflight](https://github.com/betaflight/betaflight/pull/15979), [INAV](https://github.com/iNavFlight/inav/pull/12206) | 2 | uvarint encoding of the value 128 |
 | [libcoap](https://github.com/obgm/libcoap/pull/2230) | 1 | reject a CoAP option delta above 65535 |
 | Boost: [ICL](https://github.com/boostorg/icl/pull/60), [Integer](https://github.com/boostorg/integer/pull/40), [Random](https://github.com/boostorg/random/pull/169), [Algorithm](https://github.com/boostorg/algorithm/pull/135) | 4 | interval endpoint overflow, GCD remainder overflow at the minimum value, degenerate negative-binomial parameters |
