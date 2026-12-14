@@ -2,7 +2,7 @@
 
 I send bug fixes to widely used open-source C and C++ projects, and I build the tooling that checks them.
 
-- **Upstream fixes.** 60 pull requests merged across 29 projects: flight controllers, an RTOS, a Ruby implementation, Linux system and storage tools, and network, parsing and numeric libraries. Most are defects in input handling and integer arithmetic, found with bounded model checking (CBMC), sanitizers and AI assistance.
+- **Upstream fixes.** 61 pull requests merged across 29 projects: flight controllers, an RTOS, a Ruby implementation, Linux system and storage tools, and network, parsing and numeric libraries. Most are defects in input handling and integer arithmetic, found with bounded model checking (CBMC), sanitizers and AI assistance.
 - **[dawnr](https://github.com/trestoncuzzort/dawnr).** Research software for coding with language models and checking the generated programs against tests and seven formal verifiers (Dafny, Verus, SPARK, Frama-C, Lean 4, Rocq, F\*), with a separate CBMC gate for real C functions.
 - **[shipm](https://github.com/trestoncuzzort/shipm).** Shows what a pull request changes in a C program's behaviour: for every changed function it runs the old and the new version on the same inputs, and CBMC either proves that they agree within stated bounds or finds an input where they differ. Each difference is replayed on compiled code under sanitizers before it is reported. Milestone 1 of 9 (the `shipm check` command for C) runs end to end; built in the open.
 - **[tup](https://github.com/trestoncuzzort/tup).** Linux From Scratch for arm64 built by a driver instead of by hand, with a receipt for every step: 139 book pages, 96 hashed source tarballs, and a disk image that boots under UEFI.
@@ -14,7 +14,7 @@ I send bug fixes to widely used open-source C and C++ projects, and I build the 
 |---|---|---|
 | [PX4 Autopilot](https://github.com/PX4/PX4-Autopilot/pulls?q=is%3Apr+author%3Atrestoncuzzort+is%3Amerged) | 27 | [send buffer too small for a full signed MAVLink frame](https://github.com/PX4/PX4-Autopilot/pull/29164), [S.Bus output values below the scale offset](https://github.com/PX4/PX4-Autopilot/pull/29149), [ring buffer indices after deallocate](https://github.com/PX4/PX4-Autopilot/pull/29070) |
 | [Zephyr RTOS](https://github.com/zephyrproject-rtos/zephyr/pulls?q=is%3Apr+author%3Atrestoncuzzort+is%3Amerged) | 1 | [bitarray: overflow in region bounds checks](https://github.com/zephyrproject-rtos/zephyr/pull/123506) |
-| [libuv](https://github.com/libuv/libuv/pulls?q=is%3Apr+author%3Atrestoncuzzort+is%3Amerged) | 1 | [idna: reject truncated UTF-8 sequences](https://github.com/libuv/libuv/pull/5414) |
+| [libuv](https://github.com/libuv/libuv/pulls?q=is%3Apr+author%3Atrestoncuzzort+is%3Amerged) | 2 | [idna: reject truncated UTF-8 sequences](https://github.com/libuv/libuv/pull/5414), [linux: report every cpu model in `uv_cpu_info`](https://github.com/libuv/libuv/pull/5529) |
 | [open62541](https://github.com/open62541/open62541/pulls?q=is%3Apr+author%3Atrestoncuzzort+is%3Amerged) | 1 | [UA_DateTime_parse truncated the year to 16 bits](https://github.com/open62541/open62541/pull/8686) |
 | [fwupd](https://github.com/fwupd/fwupd/pulls?q=is%3Apr+author%3Atrestoncuzzort+is%3Amerged) | 1 | [kernel command line: skip repeated separators](https://github.com/fwupd/fwupd/pull/11580) |
 | [Net-SNMP](https://github.com/net-snmp/net-snmp/pulls?q=is%3Apr+author%3Atrestoncuzzort+is%3Amerged) | 1 | [port number truncated in netsnmp_parse_ep_str()](https://github.com/net-snmp/net-snmp/pull/1197) |
