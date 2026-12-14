@@ -2,7 +2,7 @@
 
 I send bug fixes to widely used open-source C and C++ projects, and I build the tooling that checks them.
 
-- **Upstream fixes.** 70 pull requests merged across 33 projects: flight controllers, an RTOS, a Ruby implementation, Linux system and storage tools, and network, parsing and numeric libraries. Most are defects in input handling and integer arithmetic, found with bounded model checking (CBMC), sanitizers and AI assistance.
+- **Upstream fixes.** 70 pull requests merged across 33 projects: flight controllers, an RTOS, a Ruby implementation, Linux system and storage tools, and network, authentication, parsing and numeric libraries. Most are defects in input handling and integer arithmetic, found with bounded model checking (CBMC), sanitizers and AI assistance.
 - **[dawnr](https://github.com/trestoncuzzort/dawnr).** Research software for coding with language models and checking the generated programs against tests and seven formal verifiers (Dafny, Verus, SPARK, Frama-C, Lean 4, Rocq, F\*), with a separate CBMC gate for real C functions.
 - **[shipm](https://github.com/trestoncuzzort/shipm).** Shows what a pull request changes in a C program's behaviour: for every changed function it runs the old and the new version on the same inputs, and CBMC either proves that they agree within stated bounds or finds an input where they differ. Each difference is replayed on compiled code under sanitizers before it is reported. Milestone 1 of 9 (the `shipm check` command for C) runs end to end; built in the open.
 - **[tup](https://github.com/trestoncuzzort/tup).** Linux From Scratch for arm64 built by a driver instead of by hand, with a receipt for every step: 139 book pages, 96 hashed source tarballs, and a disk image that boots under UEFI.
