@@ -6,11 +6,7 @@ I send bug fixes to widely used open-source C and C++ projects, and I build the 
 - **[dawnr](https://github.com/trestoncuzzort/dawnr).** Research software for coding with language models and checking the generated programs against tests and seven formal verifiers (Dafny, Verus, SPARK, Frama-C, Lean 4, Rocq, F\*), with a separate CBMC gate for real C functions (soon to include Rust and then other languages in sequence).
 - **[shipm](https://github.com/trestoncuzzort/shipm).** Shows what a pull request changes in a C program's behaviour: for every changed function it runs the old and the new version on the same inputs, and CBMC either proves that they agree within stated bounds or finds an input where they differ. Each difference is replayed on compiled code under sanitizers before it is reported. Milestone 1 of 9 (the `shipm check` command for C) runs end to end; built in the open.
 - **[tup](https://github.com/trestoncuzzort/tup).** Linux From Scratch for arm64 built by a driver instead of by hand, with a receipt for every step: 139 book pages, 96 hashed source tarballs, and a disk image that boots under UEFI.
-- **[locallm](https://github.com/trestoncuzzort/locallm).** A transformer trainer that builds language models from random weights on local hardware: tokenizer, multi-GPU training with exact resume, KV-cache and int8 inference, and a research record registered before each experiment ran.
-
-#### Worst PR known to github
-
-https://github.com/subsurface/subsurface/pull/5209
+- **[locallm](https://github.com/trestoncuzzort/locallm).** A transformer trainer that builds language models from random weights on local hardware: tokenizer, multi-GPU training with exact resume, KV-cache and int8 inference, and a research record registered before each experiment 
 
 #### Merged upstream
 
