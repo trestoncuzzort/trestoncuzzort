@@ -1,4 +1,4 @@
-**[music](https://open.spotify.com/artist/3cVbkkTP1NDuEGiKFMFcRe).**
+**[music](https://open.spotify.com/artist/3cVbkkTP1NDuEGiKFMFcRe)**
 
 ### Hi, I'm Treston.
 
