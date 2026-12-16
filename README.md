@@ -1,3 +1,5 @@
+**[music](https://open.spotify.com/artist/3cVbkkTP1NDuEGiKFMFcRe).**
+
 ### Hi, I'm Treston.
 
 I send bug fixes to widely used open-source C and C++ projects, and I build the tooling that checks them.
