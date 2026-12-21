@@ -8,6 +8,8 @@ I send bug fixes to widely used open-source C and C++ projects, and I build the 
 - **[tup](https://github.com/trestoncuzzort/tup).** Linux From Scratch for arm64 built by a driver instead of by hand, with a receipt for every step: 139 book pages, 96 hashed source tarballs, and a disk image that boots under UEFI.
 - **[locallm](https://github.com/trestoncuzzort/locallm).** A transformer trainer that builds language models from random weights on local hardware: tokenizer, multi-GPU training with exact resume, KV-cache and int8 inference, and a research record registered before each experiment 
 
+woah... my name is on [curl's thank-you list](https://curl.se/docs/thanks.html) and on the [Boost.Integer library page](https://www.boost.org/library/latest/integer/).
+
 #### Merged upstream
 
 | Project | Merged | Examples |
