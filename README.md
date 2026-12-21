@@ -1,8 +1,10 @@
-### Hi, I'm Treston.
+### Treston Cuzzort
 
-I send bug fixes to widely used open-source C and C++ projects, and I build the tooling that checks them.
+**Systems engineer · AI reliability and infrastructure**
 
-- **Upstream fixes.** 86 fixes landed across 39 projects (79 merged pull requests, and 7 that maintainers applied as commits with me as the author), among them PX4 Autopilot, curl, mruby, PHP, Zephyr, libuv, Boost, rsync, btrfs-progs and kmod.
+I work on the reliability of systems software and of code written by language models. I find and fix defects in widely used C and C++ infrastructure, and I build the verification, build and training systems around that work.
+
+- **Upstream fixes.** 86 fixes landed across 39 projects (79 merged pull requests, and 7 that maintainers applied as commits with me as the author), among them PX4 Autopilot, curl, mruby, PHP, Zephyr, libuv, Boost, rsync, btrfs-progs and kmod. They span flight controllers, a Ruby implementation, an RTOS, Linux system and storage tools, and network, authentication, parsing and numeric libraries. Most are defects in input handling and integer arithmetic, found with bounded model checking (CBMC), sanitizers and AI assistance.
 - **[dawnr](https://github.com/trestoncuzzort/dawnr).** Research software for coding with language models and checking the generated programs against tests and seven formal verifiers (Dafny, Verus, SPARK, Frama-C, Lean 4, Rocq, F\*), with a separate CBMC gate for real C functions (soon to include Rust and then other languages in sequence).
 - **[shipm](https://github.com/trestoncuzzort/shipm).** Shows what a pull request changes in a C program's behaviour: for every changed function it runs the old and the new version on the same inputs, and CBMC either proves that they agree within stated bounds or finds an input where they differ. Each difference is replayed on compiled code under sanitizers before it is reported. Milestone 1 of 9 (the `shipm check` command for C) runs end to end; built in the open.
 - **[tup](https://github.com/trestoncuzzort/tup).** Linux From Scratch for arm64 built by a driver instead of by hand, with a receipt for every step: 139 book pages, 96 hashed source tarballs, and a disk image that boots under UEFI.
