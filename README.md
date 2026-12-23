@@ -45,4 +45,6 @@ Three more fixes were applied by the maintainers as commits with me as the autho
 
 #### Contact
 
-[tuptech.org](https://tuptech.org)
+Open to full-time software engineering roles, remote or on site. U.S. citizen in Tuscaloosa, Alabama, able to relocate.
+
+[LinkedIn](https://www.linkedin.com/in/trestoncuzzort) · [tuptech.org](https://tuptech.org)
